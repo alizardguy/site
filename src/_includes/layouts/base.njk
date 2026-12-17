@@ -1,16 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>alizardguy.com</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>{{ title or "alizardguy" }}</title>
 </head>
 <body>
     <main>
-        <p>Welcome to my site.</p>
-        <address>
-        Contact: <a href="mailto:contact@alizardguy.com">contact@alizardguy.com</a>
-        </address>
+        {{ content | safe }}
     </main>
 </body>
 </html>
