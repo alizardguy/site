@@ -1,0 +1,5 @@
+{
+    "layout" : "layouts/comic.njk",
+    "tags" : "comics",
+    "permalink" : "/c/{{ page.fileSlug }}.html"
+}

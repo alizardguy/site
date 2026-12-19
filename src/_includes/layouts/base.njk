@@ -8,8 +8,11 @@
     {% if description %}
     <meta name="description" content="{{ description }}">
     {% endif %}
+    
+    <link rel="stylesheet" href="/assets/css/base.css">
 </head>
 <body>
+    {% include "partials/header.html" %}
     <main>
         {{ content | safe }}
     </main>

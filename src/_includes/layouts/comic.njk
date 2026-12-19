@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>{{ title or "---" }}</title>
+    {% if description %}
+    <meta name="description" content="{{ description }}">
+    {% endif %}
+
+    <link rel="stylesheet" href="/assets/css/comic.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+</head>
+<body>
+    {% include "partials/header.html" %}
+    <main>
+        <div class="panel">
+            <h2>{{ titleText }}</h2>
+            <figure>
+                <img width="90%" src="{{ image }}" alt="{{ alt }} title={{ titleText }}">
+            </figure>
+            <ul>
+                <li><a>Prev</a></li>
+                <li><a>Next</a></li>
+            </ul>
+            {% if content %}
+                {{ content | safe }}
+            {% endif %}
+        <div>
+    </main>
+</body>
+</html>
