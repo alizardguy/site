@@ -8,7 +8,10 @@
     {% if description %}
     <meta name="description" content="{{ description }}">
     {% endif %}
-    
+
+    {% if style %}
+    <link rel="stylesheet" href="/assets/css/{{ style }}">
+    {% endif %}
     <link rel="stylesheet" href="/assets/css/base.css">
     <link rel="stylesheet" href="/assets/css/header.css">
 </head>
