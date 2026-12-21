@@ -1,0 +1,39 @@
+.top-header
+{
+    position: sticky;
+    top: 0;
+    width: 100%;
+}
+
+.navbar 
+{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin: 0 1%;
+}
+
+.nav-list
+{
+    margin-left: 0;
+    padding-left: 0;
+    display: flex;
+    list-style: none;
+    gap: 3px;
+    background-color: var(--navbar-bg-color);
+    backdrop-filter: blur(14px);
+    border-radius: 10px; 
+
+}
+
+.nav-list-item 
+{
+    background-color: transparent;
+    padding: 5px;
+    min-width: 50px;
+    text-align: center;
+    height: 39px;
+    width: 90px;
+    align-items: center;
+    align-content: center;
+}
