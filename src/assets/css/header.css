@@ -8,14 +8,13 @@
 .navbar 
 {
     display: flex;
-    justify-content: flex-end;
     align-items: center;
     margin: 0 1%;
 }
 
 .nav-list
 {
-    margin-left: 0;
+    margin-left: auto;
     padding-left: 0;
     display: flex;
     list-style: none;
@@ -36,4 +35,23 @@
     width: 90px;
     align-items: center;
     align-content: center;
+}
+
+.site-title-box
+{
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    background-color: var(--navbar-bg-color);
+    backdrop-filter: blur(14px);
+    border-radius: 10px; 
+    width: 49px;
+    height: 49px;
+    padding: 5px;
+}
+
+.site-title-box img {
+    display: block;
+    min-height: 100%;
+    min-width: 100%;
 }
