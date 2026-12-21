@@ -21,13 +21,14 @@
     gap: 3px;
     background-color: var(--navbar-bg-color);
     backdrop-filter: blur(14px);
-    border-radius: 10px; 
+    border-radius: 10px;
 
 }
 
+
+
 .nav-list-item 
 {
-    background-color: transparent;
     padding: 5px;
     min-width: 50px;
     text-align: center;
@@ -35,6 +36,7 @@
     width: 90px;
     align-items: center;
     align-content: center;
+    height: 49px;
 }
 
 .site-title-box
