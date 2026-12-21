@@ -58,8 +58,12 @@
 }
 
 .nav-button {
-    border-radius: 10px; 
-    padding: 10px;
+    border-radius: 10px;
+    align-items: center;
+    align-content: center;
+    display: block;
+    height: 100%;
+    width: 100%;
     color: var(--text-color);
     text-decoration: none;
     transition: color 0.3s ease, background-color 0.3s ease;
