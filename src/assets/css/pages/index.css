@@ -1,0 +1,11 @@
+.home-block-list {
+    display: flex;
+    justify-content: center;
+}
+
+.home-intro-block {
+    margin-top: 20px;
+    padding: 5px;
+    max-width: 1500px;
+    width: 100%;
+}

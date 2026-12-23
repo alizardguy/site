@@ -1,20 +1,26 @@
 
 :root {
-    --bg-color: #041E2B;
-    --navbar-bg-color: #353e436c;
-    --text-color: #e0e0e0;
-    --text-hover-color: black;
-    --code-block-color: black;
+    --background: #11151c;
+    --header: #11151c42;
+    --surface: #24282f;
+    --text: #e0e0e0;
+    --subtext: #bbbbbb;
     --shadow-color: #050505; 
     --navlink-color: rgb(72, 255, 0);
 }
 
 body {
-    background-color: var(--bg-color);
-    color: var(--text-color);
+    background-color: var(--background);
+    color: var(--text);
     min-height: 100%;
 }
 
 h1,h2,h3 {
     line-height: 1.2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
